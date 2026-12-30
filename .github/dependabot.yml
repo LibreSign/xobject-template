@@ -2,39 +2,44 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
 version: 2
-updates:
-  - package-ecosystem: composer
-    directory: "/"
+
+multi-ecosystem-groups:
+  all-dependencies:
     schedule:
       interval: daily
-    open-pull-requests-limit: 10
     labels:
       - dependencies
       - security
-    groups:
-      composer-patch-minor:
-        patterns:
-          - "*"
-        update-types:
-          - "minor"
-          - "patch"
     assignees:
-      - "libresign"
+      - libresign
+
+updates:
+  - package-ecosystem: composer
+    directories:
+      - /
+      - /vendor-bin/mutation
+      - /vendor-bin/phpbench
+      - /vendor-bin/phpcpd
+      - /vendor-bin/phpcs
+      - /vendor-bin/phpmd
+      - /vendor-bin/phpunit
+      - /vendor-bin/psalm
+      - /vendor-bin/qa
+      - /vendor-bin/rector
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
+
+  - package-ecosystem: pip
+    directory: /docs
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
 
   - package-ecosystem: github-actions
-    directory: "/"
-    schedule:
-      interval: weekly
-    open-pull-requests-limit: 10
-    labels:
-      - dependencies
-      - security
-    groups:
-      actions-patch-minor:
-        patterns:
-          - "*"
-        update-types:
-          - "minor"
-          - "patch"
-    assignees:
-      - "libresign"
+    directory: /
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
+
+  - package-ecosystem: docker
+    directory: /.docker
+    patterns: ["*"]
+    multi-ecosystem-group: all-dependencies
