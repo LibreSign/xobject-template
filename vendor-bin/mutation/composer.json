@@ -5,6 +5,6 @@
     }
   },
   "require": {
-    "infection/infection": "^0.29"
+    "infection/infection": "^0.35"
   }
 }
