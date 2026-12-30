@@ -5,6 +5,7 @@
   "extends": [
     "config:recommended",
     "group:all",
+    ":gitSignOff",
     ":disableDependencyDashboard"
   ],
   "enabledManagers": [
