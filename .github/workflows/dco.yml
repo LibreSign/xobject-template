@@ -27,7 +27,7 @@ jobs:
               continue
             fi
 
-            if ! git log -1 --format=%B "$sha" | grep -qi '^Signed-off-by:'; then
+            if ! grep -qi '^Signed-off-by:' <<< "$(git log -1 --format=%B "$sha")"; then
               echo "Missing Signed-off-by in commit $sha"
               invalid=1
             fi
