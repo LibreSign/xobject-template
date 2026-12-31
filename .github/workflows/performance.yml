@@ -27,7 +27,7 @@ jobs:
           php-version: ${{ steps.php_min.outputs.version }}
           coverage: none
       - run: composer install --no-interaction --prefer-dist
-      - run: composer bin all install --no-interaction --prefer-dist
+      - run: composer bin phpbench install --no-interaction --prefer-dist
       
       - name: Run benchmarks (strict CI mode with verbose output)
         run: |
