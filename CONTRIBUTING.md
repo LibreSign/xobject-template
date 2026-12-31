@@ -23,6 +23,8 @@ Run key checks before opening/updating PR:
 - `composer run test:coverage`
 - `composer run deps:audit`
 
+The tools in `vendor-bin/qa` (`composer run bc:check` and `composer run composer:normalize:check`) need PHP 8.4.
+
 ## Coverage policy
 
 - CI generates Clover XML and HTML reports under `build/coverage/`
