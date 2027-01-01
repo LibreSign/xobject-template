@@ -11,7 +11,7 @@ template: |
   ## Contributors
 
   $CONTRIBUTORS
-change-template: '- $TITLE (#$NUMBER)'
+change-template: '- $CHANGE_TITLE ($CHANGE_REFERENCE)'
 categories:
   - title: 'Features'
     labels:
