@@ -55,7 +55,7 @@ body:
     id: php_version
     attributes:
       label: PHP version
-      placeholder: '8.2.x'
+      placeholder: '8.3.x'
     validations:
       required: true
   - type: input

@@ -13,7 +13,7 @@
     "css"
   ],
   "require": {
-    "php": "^8.2.37",
+    "php": ">=8.3",
     "symfony/polyfill-intl-normalizer": "^1.0",
     "symfony/process": "^7.0"
   },
@@ -33,6 +33,9 @@
     }
   },
   "config": {
+    "platform": {
+      "php": "8.3.38"
+    },
     "sort-packages": true,
     "process-timeout": 600,
     "allow-plugins": {
