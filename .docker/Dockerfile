@@ -1,7 +1,7 @@
 # SPDX-FileCopyrightText: 2026 LibreSign
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-FROM php:8.2-cli
+FROM php:8.3-cli
 
 ARG UID=1000
 ARG GID=1000

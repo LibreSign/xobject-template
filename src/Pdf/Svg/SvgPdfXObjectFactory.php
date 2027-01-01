@@ -15,7 +15,7 @@ use LibreSign\XObjectTemplate\Pdf\EmbeddedPdfImage;
 
 final readonly class SvgPdfXObjectFactory implements SvgPdfXObjectFactoryInterface
 {
-    private const LIBXML_PARSE_FLAGS = 2144; // LIBXML_NONET | LIBXML_NOERROR | LIBXML_NOWARNING
+    private const int LIBXML_PARSE_FLAGS = 2144; // LIBXML_NONET | LIBXML_NOERROR | LIBXML_NOWARNING
 
     public function __construct(
         private ColorParser $colorParser = new ColorParser(),
@@ -25,6 +25,7 @@ final readonly class SvgPdfXObjectFactory implements SvgPdfXObjectFactoryInterfa
     ) {
     }
 
+    #[\Override]
     public function create(string $svgContents, string $source): EmbeddedPdfImage
     {
         $svg = $this->parseSvgRoot($svgContents, $source);

@@ -53,6 +53,7 @@ final readonly class XObjectTemplateCompiler implements XObjectTemplateCompilerI
      *
      * @throws UnsupportedSubsetException If the HTML fragment contains an unsupported element.
      */
+    #[\Override]
     public function compile(CompileRequest $request): CompileResult
     {
         $start = hrtime(true);

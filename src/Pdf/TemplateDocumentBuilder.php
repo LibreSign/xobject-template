@@ -17,7 +17,7 @@ use LibreSign\XObjectTemplate\Layout\LayoutResult;
 
 final readonly class TemplateDocumentBuilder
 {
-    private const DEFAULT_FONT_RESOURCES = [
+    private const array DEFAULT_FONT_RESOURCES = [
         'F1' => [
             'Type' => '/Font',
             'Subtype' => '/Type1',

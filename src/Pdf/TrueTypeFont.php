@@ -15,8 +15,8 @@ use InvalidArgumentException;
  */
 final class TrueTypeFont
 {
-    private const MIN_BYTES = 64;
-    private const MAX_BYTES = 33554432;
+    private const int MIN_BYTES = 64;
+    private const int MAX_BYTES = 33554432;
     private readonly string $bytes;
     /** @var array<string, array{offset: int, length: int}> */
     private array $tables = [];

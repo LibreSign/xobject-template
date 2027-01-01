@@ -19,6 +19,7 @@ final readonly class FilesystemImageSourceReader implements FilesystemImageSourc
         $this->warningConverter = $warningConverter ?? new PhpWarningToExceptionConverter();
     }
 
+    #[\Override]
     public function read(string $source): string
     {
         $this->assertReadableSource($source);

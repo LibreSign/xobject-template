@@ -2,5 +2,10 @@
   "require": {
     "roave/backward-compatibility-check": "^8.10",
     "ergebnis/composer-normalize": "^2.44"
+  },
+  "config": {
+    "platform": {
+      "php": "8.4.29"
+    }
   }
 }

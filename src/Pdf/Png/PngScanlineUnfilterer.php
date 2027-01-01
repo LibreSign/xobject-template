@@ -25,6 +25,7 @@ final readonly class PngScanlineUnfilterer implements PngScanlineUnfiltererInter
     /**
      * @return list<string>
      */
+    #[\Override]
     public function unfilter(string $idat, int $height, int $rowLength, int $bytesPerPixel): array
     {
         $inflated = $this->warningConverter->run(

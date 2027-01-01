@@ -9,8 +9,8 @@ namespace LibreSign\XObjectTemplate\Pdf;
 
 final readonly class StandardFontMetrics
 {
-    private const DEFAULT_WIDTH = 600.0;
-    private const HELVETICA_WIDTHS = [
+    private const float DEFAULT_WIDTH = 600.0;
+    private const array HELVETICA_WIDTHS = [
         ' ' => 278.0, '!' => 278.0, '"' => 355.0, '#' => 556.0, '$' => 556.0, '%' => 889.0,
         '&' => 667.0, '\'' => 222.0, '(' => 333.0, ')' => 333.0, '*' => 389.0, '+' => 584.0,
         ',' => 278.0, '-' => 333.0, '.' => 278.0, '/' => 278.0,
@@ -31,7 +31,7 @@ final readonly class StandardFontMetrics
         'y' => 500.0, 'z' => 500.0,
         '{' => 334.0, '|' => 260.0, '}' => 334.0, '~' => 584.0,
     ];
-    private const TIMES_WIDTHS = [
+    private const array TIMES_WIDTHS = [
         ' ' => 250.0, '!' => 333.0, '"' => 408.0, '#' => 500.0, '$' => 500.0, '%' => 833.0,
         '&' => 778.0, '\'' => 180.0, '(' => 333.0, ')' => 333.0, '*' => 500.0, '+' => 564.0,
         ',' => 250.0, '-' => 333.0, '.' => 250.0, '/' => 278.0,

@@ -18,7 +18,7 @@ use DOMElement;
  */
 final class SvgTransformResolver
 {
-    private const MAX_ANCESTOR_DEPTH = 2048;
+    private const int MAX_ANCESTOR_DEPTH = 2048;
 
     /**
      * Compute the cumulative transform matrix for an element.

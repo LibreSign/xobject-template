@@ -14,7 +14,7 @@ use PHPUnit\Framework\TestCase;
 
 final class TrueTypeFontTest extends TestCase
 {
-    private const FIXTURE = '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf';
+    private const string FIXTURE = '/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf';
 
     public function testReadsActualCmapMetricsAndFontDescriptor(): void
     {

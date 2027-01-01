@@ -13,6 +13,7 @@ use InvalidArgumentException;
 /** @internal */
 final readonly class PhpWarningToExceptionConverter implements WarningToExceptionConverterInterface
 {
+    #[\Override]
     public function run(callable $operation, string $message): mixed
     {
         set_error_handler(
