@@ -21,6 +21,7 @@ final readonly class PngParser implements PngParserInterface
         $this->headerUnpacker = $headerUnpacker ?? new PhpPngHeaderUnpacker();
     }
 
+    #[\Override]
     public function parse(string $contents): ParsedPngImage
     {
         $this->assertPngSignature($contents);

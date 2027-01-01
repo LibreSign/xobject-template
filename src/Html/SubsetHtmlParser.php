@@ -15,9 +15,9 @@ use LibreSign\XObjectTemplate\Exception\UnsupportedSubsetException;
 
 final class SubsetHtmlParser
 {
-    private const HTML_WRAPPER = '<?xml encoding="utf-8" ?><body>%s</body>';
-    private const LIBXML_HTML_PARSE_FLAGS = 96; // LIBXML_NOERROR | LIBXML_NOWARNING
-    private const INHERITABLE_STYLE_PROPERTIES = [
+    private const string HTML_WRAPPER = '<?xml encoding="utf-8" ?><body>%s</body>';
+    private const int LIBXML_HTML_PARSE_FLAGS = 96; // LIBXML_NOERROR | LIBXML_NOWARNING
+    private const array INHERITABLE_STYLE_PROPERTIES = [
         'color' => true,
         'font-family' => true,
         'font-size' => true,

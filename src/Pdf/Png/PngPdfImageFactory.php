@@ -34,6 +34,7 @@ final readonly class PngPdfImageFactory implements PngPdfImageFactoryInterface
         $this->scanlineCompressor = $scanlineCompressor ?? new PhpPngScanlineCompressor();
     }
 
+    #[\Override]
     public function create(string $contents): EmbeddedPdfImage
     {
         $png = $this->parser->parse($contents);

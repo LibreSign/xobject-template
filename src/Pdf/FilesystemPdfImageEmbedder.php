@@ -37,6 +37,7 @@ final readonly class FilesystemPdfImageEmbedder implements PdfImageEmbedderInter
         $this->svgXObjectFactory = $svgXObjectFactory ?? new SvgPdfXObjectFactory();
     }
 
+    #[\Override]
     public function embed(string $source): EmbeddedPdfImage
     {
         $contents = $this->sourceReader->read($source);

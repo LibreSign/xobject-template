@@ -40,6 +40,7 @@ final readonly class HarfBuzzComplexTextShaper implements ComplexTextShaperInter
      *   dx: int, dy: int, cluster: int, logical: int
      * }>
      */
+    #[\Override]
     public function shape(string $text, TrueTypeFont $font): array
     {
         $runs = $this->paragraphRuns($text);
@@ -69,6 +70,7 @@ final readonly class HarfBuzzComplexTextShaper implements ComplexTextShaperInter
      *   advance: int, dx: int, dy: int, cluster: int, logical: int
      * }>
      */
+    #[\Override]
     public function shapeWithFonts(string $text, array $fonts): array
     {
         $runs = $this->fontRuns($this->paragraphRuns($text), $fonts);

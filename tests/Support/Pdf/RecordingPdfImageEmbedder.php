@@ -24,6 +24,7 @@ final class RecordingPdfImageEmbedder implements PdfImageEmbedderInterface
     ) {
     }
 
+    #[\Override]
     public function embed(string $source): EmbeddedPdfImage
     {
         $this->sources[] = $source;

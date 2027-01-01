@@ -10,8 +10,9 @@ namespace LibreSign\XObjectTemplate\Pdf\Png;
 /** @internal */
 final class PhpPngHeaderUnpacker implements PngHeaderUnpackerInterface
 {
-    private const HEADER_BYTES = 13;
+    private const int HEADER_BYTES = 13;
 
+    #[\Override]
     public function unpack(string $data): array|false
     {
         if (strlen($data) < self::HEADER_BYTES) {

@@ -12,7 +12,7 @@ use LibreSign\XObjectTemplate\Dto\CompileResult;
 
 final readonly class SinglePagePdfExporter
 {
-    private const PDF_HEADER = "%PDF-1.4\n%\xE2\xE3\xCF\xD3\n";
+    private const string PDF_HEADER = "%PDF-1.4\n%\xE2\xE3\xCF\xD3\n";
 
     private CompileResultResourceExtractor $resourceExtractor;
 

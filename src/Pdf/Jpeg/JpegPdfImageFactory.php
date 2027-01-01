@@ -17,6 +17,7 @@ final readonly class JpegPdfImageFactory implements JpegPdfImageFactoryInterface
     /**
      * @param array<int|string, mixed> $imageInfo
      */
+    #[\Override]
     public function create(string $contents, array $imageInfo): EmbeddedPdfImage
     {
         $width = $imageInfo[0] ?? null;

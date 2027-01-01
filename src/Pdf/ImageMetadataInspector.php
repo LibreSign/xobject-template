@@ -15,6 +15,7 @@ final readonly class ImageMetadataInspector implements ImageMetadataInspectorInt
     /**
      * @return array<int|string, mixed>
      */
+    #[\Override]
     public function detect(string $contents, string $source): array
     {
         $imageInfo = getimagesizefromstring($contents);
@@ -28,6 +29,7 @@ final readonly class ImageMetadataInspector implements ImageMetadataInspectorInt
     /**
      * @param array<int|string, mixed> $imageInfo
      */
+    #[\Override]
     public function resolveMimeType(array $imageInfo, string $source): string
     {
         if (!array_key_exists('mime', $imageInfo)) {

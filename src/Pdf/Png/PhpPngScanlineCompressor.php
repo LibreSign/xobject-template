@@ -10,6 +10,7 @@ namespace LibreSign\XObjectTemplate\Pdf\Png;
 /** @internal */
 final class PhpPngScanlineCompressor implements PngScanlineCompressorInterface
 {
+    #[\Override]
     public function compress(string $scanlines): string|false
     {
         return gzcompress($scanlines);
